@@ -70,6 +70,7 @@ export default function Effects() {
 
     // blocks rise into place
     document.querySelectorAll("[data-rv]").forEach((el) => add(inView(el, () => {
+      el.classList.add("in");
       animate(el, { opacity: [0, 1], y: [28, 0] }, { type: "spring", visualDuration: 0.9, bounce: 0, delay: idx(el) * 0.08 });
     }, { margin: "0px 0px -8% 0px", amount: 0.05 })));
 

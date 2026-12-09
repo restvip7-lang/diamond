@@ -5,15 +5,10 @@ import ProductCard from "@/components/ProductCard";
 import Facts from "@/components/Facts";
 import Effects from "@/components/Effects";
 import OrderForm from "@/components/OrderForm";
+import CareMark from "@/components/CareMark";
 import { pick } from "@/lib/products";
 import { formatPrice } from "@/lib/site";
 
-const careIcons = [
-  <><path d="M20 4l2.6 9.4L32 16l-9.4 2.6L20 28l-2.6-9.4L8 16l9.4-2.6z" /><path d="M31 27l1 3.5 3.5 1-3.5 1-1 3.5-1-3.5-3.5-1 3.5-1z" /></>,
-  <><path d="M4 13h20v15H4zM24 18h7l5 5v5H24z" /><circle cx="11" cy="30" r="3" /><circle cx="30" cy="30" r="3" /></>,
-  <><path d="M8 16a12 12 0 0 1 22-4M32 24a12 12 0 0 1-22 4" /><path d="M30 5v7h-7M10 35v-7h7" /></>,
-  <><path d="M6 16h28v18H6zM4 10h32v6H4zM20 10v24" /><path d="M20 10c-3-6-10-6-9-1 1 3 6 1 9 1zM20 10c3-6 10-6 9-1-1 3-6 1-9 1z" /></>,
-];
 
 function Words({ text, start = 0 }) {
   return text.split(" ").map((w, i) => (
@@ -148,7 +143,7 @@ export default async function Home({ params }) {
           <div className="care" aria-label={t.care.label}>
             {t.care.items.map(([h, p], i) => (
               <div key={h} className="care__item">
-                <svg viewBox="0 0 40 40" aria-hidden="true">{careIcons[i]}</svg>
+                <CareMark i={i} />
                 <h3>{h}</h3>
                 <p>{p}</p>
               </div>

@@ -1,0 +1,45 @@
+// Service icons as engraved medallions: hairline ring, dotted inner ring, four
+// tiny diamonds at the cardinal points, and a jewellery-specific line icon.
+// Lines marked .d draw themselves in when the block scrolls into view (CSS).
+const icons = [
+  // lifetime care: a brilliant with two glints
+  <>
+    <path className="d" pathLength="1" d="M18 15h12l6 6-12 15-12-15z" />
+    <path className="d" pathLength="1" d="M12 21h24M18 15l3 6 3-6 3 6 3-6M21 21l3 15 3-15" />
+    <path className="d glint" pathLength="1" d="M38 5l1.2 3.3 3.3 1.2-3.3 1.2-1.2 3.3-1.2-3.3-3.3-1.2 3.3-1.2zM8 30l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z" />
+  </>,
+  // free delivery: a ribboned box in motion
+  <>
+    <path className="d" pathLength="1" d="M17 22h24v16H17zM15 17h28v5H15zM29 17v21" />
+    <path className="d" pathLength="1" d="M29 17c-2-5-8-6-8-2.5 0 2 4 2.5 8 2.5zM29 17c2-5 8-6 8-2.5 0 2-4 2.5-8 2.5z" />
+    <path className="d" pathLength="1" d="M3 26h8M6 31h7M9 36h5" />
+  </>,
+  // exchange and return: a ring between two turning arrows
+  <>
+    <circle className="d" pathLength="1" cx="24" cy="27.5" r="7.5" />
+    <path className="d" pathLength="1" d="M21 14.5h6l2 2.5-5 3.5-5-3.5z" />
+    <path className="d" pathLength="1" d="M8.6 21A16.5 16.5 0 0 1 35.5 13M36 7.5V13h-5.5M39.4 34A16.5 16.5 0 0 1 12.5 42M12 47.5V42h5.5" />
+  </>,
+  // guarantee and certificate: a seal with a tick and ribbon tails
+  <>
+    <circle className="d" pathLength="1" cx="24" cy="19" r="12" />
+    <circle className="d" pathLength="1" cx="24" cy="19" r="8.5" />
+    <path className="d" pathLength="1" d="M19.8 19.2l3 3 5.6-5.8" />
+    <path className="d" pathLength="1" d="M18 29.5L14 43l5-2.2 3 4 2-12.4M30 29.5L34 43l-5-2.2-3 4-2-12.4" />
+  </>,
+];
+
+export default function CareMark({ i }) {
+  return (
+    <span className="care__mark" aria-hidden="true">
+      <svg viewBox="0 0 96 96">
+        <circle className="d" pathLength="1" cx="48" cy="48" r="46" />
+        <circle className="dots" cx="48" cy="48" r="40.5" />
+        <g className="ticks">
+          <path d="M48 0l2 2-2 2-2-2zM96 48l-2 2-2-2 2-2zM48 96l-2-2 2-2 2 2zM0 48l2-2 2 2-2 2z" />
+        </g>
+        <g className="icon" transform="translate(20.4 20.4) scale(1.15)">{icons[i]}</g>
+      </svg>
+    </span>
+  );
+}
