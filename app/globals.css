@@ -235,7 +235,7 @@ td:first-child{color:var(--grey)}
 
 /* faq */
 .faq{display:grid;gap:32px}
-.faq h2.disp{font-size:clamp(32px,3.8vw,58px);margin-top:18px}
+.faq h2.disp{font-size:clamp(30px,3.4vw,52px);margin-top:18px;overflow-wrap:normal;hyphens:manual}
 details{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:10px 0;font:400 clamp(19px,2vw,26px)/1.25 var(--serif)}
 summary::-webkit-details-marker{display:none}
@@ -330,7 +330,6 @@ h2.disp .ln-mask{padding:.1em .05em .14em;margin:-.1em -.05em -.14em}
   .care__item:nth-child(2n){border-left:1px solid var(--line)}
   .revs{grid-template-columns:1fr 1fr;gap:20px}
   .revs .rev:last-child{display:none}
-  .foot__cta{grid-template-columns:minmax(0,1fr) auto}
   .legal{flex-direction:row;justify-content:space-between}
   .frame{inset:14px}
 }
@@ -358,7 +357,7 @@ h2.disp .ln-mask{padding:.1em .05em .14em;margin:-.1em -.05em -.14em}
   .care__item:not(:first-child){border-left:1px solid var(--line)}
   .revs{grid-template-columns:repeat(3,minmax(0,1fr))}
   .revs .rev:last-child{display:grid}
-  .faq{grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px)}
+  .faq{grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px)}
   .foot__cols{grid-template-columns:2fr 1fr 1fr 1fr}
   .foot__cols>div:first-child{grid-column:auto}
 }
@@ -367,7 +366,7 @@ h2.disp .ln-mask{padding:.1em .05em .14em;margin:-.1em -.05em -.14em}
 /* motion off: everything visible and still */
 /* order form: hairline fields on black, one silver button */
 .order{display:grid;gap:40px}
-.order__head h2.disp{font-size:clamp(32px,3.8vw,58px);margin:18px 0 20px}
+.order__head h2.disp{font-size:clamp(30px,3.4vw,52px);margin:18px 0 20px;overflow-wrap:normal;hyphens:manual}
 .order__form{position:relative;display:grid;gap:28px;max-width:640px}
 .field{display:grid;gap:8px}
 .field label{font:400 12px/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--grey)}
@@ -392,7 +391,7 @@ h2.disp .ln-mask{padding:.1em .05em .14em;margin:-.1em -.05em -.14em}
 .order__done .spark{width:20px;height:20px}
 button.link{background:none;border:0;border-bottom:1px solid var(--line);color:inherit;cursor:pointer;min-height:44px}
 @media (min-width:601px){.order__send{grid-template-columns:auto 1fr;align-items:center;gap:28px}.order__send .btn{width:auto}}
-@media (min-width:981px){.order{grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px)}}
+@media (min-width:981px){.foot__cta{grid-template-columns:minmax(0,1fr) auto}.order{grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px)}}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
