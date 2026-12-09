@@ -1,0 +1,38 @@
+{
+  "meta": { "title": "Ra.Mi: moissanite jewellery in 925 silver", "description": "Moissanite jewellery in 925 sterling silver from Aktobe, Kazakhstan. GRA certificate, Kaspi Red instalments, orders via WhatsApp." },
+  "langName": "ENG",
+  "nav": { "menu": "Main menu", "collection": "Collection", "moissanite": "Moissanite", "gift": "Gifts", "order": "Order", "home": "Ra.Mi, home", "language": "Language" },
+  "wa": { "hello": "Hello! I would like to order", "general": "Hello! I would like to know more about Ra.Mi jewellery", "gift": "Hello! I would like to order a piece as a gift" },
+  "hero": { "eyebrow": "Moissanite · 925 silver · GRA certificate", "title1": "Your own", "title2": "facet", "lead": "Moissanite jewellery from Aktobe. The stone sparkles brighter than a diamond, and our 2-carat Drop studs cost 37,700 ₸. Pay in instalments with Kaspi Red.", "cta": "Order on WhatsApp", "ghost": "Collection", "alt": "Round halo studs on a black mirror" },
+  "marquee": ["Your own facet", "925 silver", "Moissanite", "GRA certificate", "Kaspi Red"],
+  "catalog": { "cap": "Collection", "title": "Choose your sparkle", "link": "New in", "all": "All jewellery", "empty": "New pieces are coming soon. Message us on WhatsApp and we will find one for you.", "pageTitle": "Catalogue" },
+  "categories": {
+    "studs": { "name": "Studs", "alt": "Marquise-cut stud earrings" },
+    "rings": { "name": "Rings", "alt": "Solitaire ring on dark velvet" },
+    "necklaces": { "name": "Necklaces", "alt": "Fine necklace with a stone on black" },
+    "bracelets": { "name": "Bracelets", "alt": "Bracelet with a line of stones on black" }
+  },
+  "products": { "cap": "New in", "title": "Light in every facet", "link": "Full catalogue", "metal": "925 silver", "onRequest": "On request", "order": "Order", "scroll": "Scroll" },
+  "facts": {
+    "label": "Why Ra.Mi",
+    "silver": { "k": "Silver", "strip": "92.5 % pure silver", "p": "Sterling silver in every setting." },
+    "hardness": { "k": "Hardness", "scale": "Diamond 10", "p": "On the Mohs scale, close to a diamond." },
+    "cert": { "k": "Certificate", "seal": "CERTIFIED · MOISSANITE · GRA ·", "chips": ["Weight", "Colour", "Clarity"], "p": "A document for every stone." },
+    "pay": { "k": "Payment", "p": "Pay in parts with Kaspi Red." }
+  },
+  "vs": { "cap": "The stone", "title": "Moissanite or diamond", "lead": "Moissanite is grown in a lab. It is almost as hard as a diamond and splits more light.", "alt": "A large stone held in tweezers under a beam of light", "th": ["Property", "Moissanite", "Diamond"], "rows": [["Fire, dispersion", "0.104", "0.044", 1], ["Brilliance, refraction", "2.65", "2.42", 1], ["Mohs hardness", "9.25", "10", 2], ["Certificate", "GRA", "GIA, IGI", 0]] },
+  "statement": { "label": "About the brand", "a": "It shines like a diamond, yet you can", "b": "wear it every day without worry" },
+  "gift": { "cap": "Packaging", "title": "Every order is a gift", "lead": "A black box, a satin ribbon printed with our motto and a branded bag.", "aria": "Order as a gift", "alts": ["Ring in a black box", "Solitaire ring in a velvet case", "Black gift boxes with bows"] },
+  "care": { "label": "Ra.Mi service", "items": [["Lifetime care", "Free cleaning and a check of the stone settings."], ["Free delivery", "We ship across Kazakhstan."], ["Exchange and returns", "If a piece does not suit you, we exchange it or refund you."], ["Warranty and certificate", "A warranty on every piece and a GRA certificate for every stone."]] },
+  "looks": { "cap": "On you", "title": "How it is worn", "items": [["Everyday studs", "Woman wearing studs, in profile"], ["Necklace and ring", "Woman wearing a necklace and a ring with stones"], ["Evening look", "Black and white portrait of a woman with an earring"]] },
+  "faq": { "cap": "Questions", "title": "How to order", "items": [
+    ["How is moissanite different from diamond?", "Moissanite is grown in a lab. It is almost as hard (9.25 vs 10 on the Mohs scale) and splits even more light, so it sparkles brighter. And it costs many times less."],
+    ["How do I place an order?", "Send us the name of the piece or a photo from the site on WhatsApp. We will confirm availability and size."],
+    ["Can I pay in instalments?", "Yes, with Kaspi Red."],
+    ["Will moissanite go dull?", "No. With a hardness of 9.25 it does not scratch in everyday wear and keeps its sparkle for years."],
+    ["Can I exchange or return a piece?", "Yes. If it does not suit you, message us on WhatsApp and we will exchange it or refund you."],
+    ["Is there a warranty?", "Yes, on every piece. We also clean your jewellery and check the stone settings for free, however long it has been."],
+    ["Where are you based?", "Aktobe, Kazakhstan. Delivery across Kazakhstan is free."]
+  ] },
+  "footer": { "title": "Choose your piece", "cta": "Order on WhatsApp", "tagline": "Your own facet.", "city": "Aktobe, Kazakhstan.", "colCollection": "Collection", "colBrand": "Brand", "colContact": "Contact", "aboutStone": "About moissanite", "packaging": "Packaging", "looks": "How it is worn", "faq": "Questions", "legal": "925 silver · Moissanite · GRA" }
+}

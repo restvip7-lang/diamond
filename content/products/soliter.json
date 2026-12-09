@@ -1,0 +1,10 @@
+{
+  "order": 3,
+  "category": "rings",
+  "isNew": true,
+  "price": null,
+  "name": { "ru": "Кольцо «Солитер»", "kk": "«Солитер» жүзігі", "en": "Solitaire ring" },
+  "tag": null,
+  "alt": { "ru": "Кольцо-солитер на чёрной ткани", "kk": "Қара матадағы солитер жүзік", "en": "Solitaire ring on black fabric" },
+  "photos": ["/products/soliter/1.jpg"]
+}

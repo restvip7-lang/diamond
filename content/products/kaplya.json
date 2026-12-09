@@ -1,0 +1,10 @@
+{
+  "order": 1,
+  "category": "studs",
+  "isNew": true,
+  "price": 37700,
+  "name": { "ru": "Пусеты «Капля»", "kk": "«Тамшы» сырғалары", "en": "Drop studs" },
+  "tag": { "ru": "2 карата", "kk": "2 карат", "en": "2 carats" },
+  "alt": { "ru": "Серьги-капли с россыпью камней", "kk": "Тастары шашылған тамшы сырғалар", "en": "Drop earrings set with stones" },
+  "photos": ["/products/kaplya/1.jpg"]
+}

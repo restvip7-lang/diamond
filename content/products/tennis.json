@@ -1,0 +1,10 @@
+{
+  "order": 4,
+  "category": "bracelets",
+  "isNew": true,
+  "price": null,
+  "name": { "ru": "Браслет «Теннис»", "kk": "«Теннис» білезігі", "en": "Tennis bracelet" },
+  "tag": null,
+  "alt": { "ru": "Теннисные браслеты на чёрном бархате", "kk": "Қара барқыттағы теннис білезіктері", "en": "Tennis bracelets on black velvet" },
+  "photos": ["/products/tennis/1.jpg"]
+}

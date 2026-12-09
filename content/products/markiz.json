@@ -1,0 +1,10 @@
+{
+  "order": 2,
+  "category": "studs",
+  "isNew": true,
+  "price": null,
+  "name": { "ru": "Пусеты «Маркиз»", "kk": "«Маркиз» сырғалары", "en": "Marquise studs" },
+  "tag": null,
+  "alt": { "ru": "Серьги-венки из камней маркиз на чёрном атласе", "kk": "Қара атластағы маркиз тасты сырғалар", "en": "Marquise-stone wreath earrings on black satin" },
+  "photos": ["/products/markiz/1.jpg"]
+}
