@@ -1,5 +1,4 @@
 import LangSwitch from "./LangSwitch";
-import { waLink } from "@/lib/site";
 
 export default function Header({ lang, t }) {
   return (
@@ -15,7 +14,7 @@ export default function Header({ lang, t }) {
         </a>
         <div className="nav__end">
           <LangSwitch lang={lang} label={t.nav.language} />
-          <a className="btn" href={waLink(t.wa.general)}>{t.nav.order}</a>
+          <a className="btn" href={`/${lang}#order`}>{t.nav.order}</a>
         </div>
       </div>
     </header>

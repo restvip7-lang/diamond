@@ -365,6 +365,35 @@ h2.disp .ln-mask{padding:.1em .05em .14em;margin:-.1em -.05em -.14em}
 @media (min-width:1280px){.grid4.grid--cat{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* motion off: everything visible and still */
+/* order form: hairline fields on black, one silver button */
+.order{display:grid;gap:40px}
+.order__head h2.disp{font-size:clamp(32px,3.8vw,58px);margin:18px 0 20px}
+.order__form{position:relative;display:grid;gap:28px;max-width:640px}
+.field{display:grid;gap:8px}
+.field label{font:400 12px/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--grey)}
+.field input,.field select{width:100%;min-height:52px;margin:0;padding:10px 0;font:300 18px/1.3 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(207,210,214,.35);border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .25s ease,box-shadow .25s ease}
+.field input::placeholder{color:var(--dim);opacity:1}
+.field input:focus-visible,.field select:focus-visible{outline:none;border-bottom-color:var(--silver);box-shadow:0 1px 0 var(--silver)}
+.field [aria-invalid="true"]{border-bottom-color:#d9a3a3}
+.field__err,.order__fail{margin:0;font-size:14px;color:#e2b4b4}
+.order__fail:empty{display:none}
+.order__fail a{text-decoration:underline;text-underline-offset:3px}
+.field__select{position:relative}
+.field__select::after{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;border-right:1px solid var(--grey);border-bottom:1px solid var(--grey);transform:translateY(-75%) rotate(45deg);pointer-events:none}
+.field select{padding-right:32px;cursor:pointer;text-overflow:ellipsis}
+.field select option{background:#121214;color:#e9e8ea}
+.field--trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.order__send{display:grid;gap:16px;margin-top:8px}
+.order__send .btn{width:100%}
+.btn:disabled{opacity:.6;cursor:progress}
+.order__note{margin:0;font-size:13px;line-height:1.5;color:var(--dim);max-width:46ch}
+.order__done{display:grid;gap:16px;justify-items:start;max-width:640px}
+.order__done .disp{font-size:clamp(28px,3vw,44px)}
+.order__done .spark{width:20px;height:20px}
+button.link{background:none;border:0;border-bottom:1px solid var(--line);color:inherit;cursor:pointer;min-height:44px}
+@media (min-width:601px){.order__send{grid-template-columns:auto 1fr;align-items:center;gap:28px}.order__send .btn{width:auto}}
+@media (min-width:981px){.order{grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px)}}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .curtain,.cur,.cue{display:none}

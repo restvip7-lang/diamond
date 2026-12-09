@@ -4,6 +4,9 @@ import { waLink } from "@/lib/site";
 import ProductCard from "@/components/ProductCard";
 import Facts from "@/components/Facts";
 import Effects from "@/components/Effects";
+import OrderForm from "@/components/OrderForm";
+import { pick } from "@/lib/products";
+import { formatPrice } from "@/lib/site";
 
 const careIcons = [
   <><path d="M20 4l2.6 9.4L32 16l-9.4 2.6L20 28l-2.6-9.4L8 16l9.4-2.6z" /><path d="M31 27l1 3.5 3.5 1-3.5 1-1 3.5-1-3.5-3.5-1 3.5-1z" /></>,
@@ -179,6 +182,21 @@ export default async function Home({ params }) {
               <details key={q} open={i === 0}><summary>{q}<i /></summary><p>{a}</p></details>
             ))}
           </div>
+        </div>
+      </section>
+      <section className="sec" id="order" aria-labelledby="order-h">
+        <div className="wrap order">
+          <div className="order__head">
+            <span className="cap">{t.order.cap}</span>
+            <h2 className="disp" id="order-h">{t.order.title}</h2>
+            <p className="lead">{t.order.lead}</p>
+          </div>
+          <OrderForm
+            lang={lang}
+            t={{ order: t.order }}
+            waHref={waLink(t.wa.general)}
+            products={getProducts().map((p) => ({ slug: p.slug, name: pick(p.name, lang), price: formatPrice(p.price, lang) }))}
+          />
         </div>
       </section>
       <Effects />

@@ -52,7 +52,7 @@ export default function Effects() {
       const sib = [...el.parentElement.children].filter((c) => c.matches(sel));
       el.style.setProperty("--i", Math.max(0, sib.indexOf(el)));
     });
-    tag(".care__item, .fact, .sec__head, .cat, .card__name, .card__row, table tr, details, .foot__cta, .foot__cols > div, .vs > div:last-child > *, .faq > div:first-child, .filters", "data-rv");
+    tag(".care__item, .fact, .sec__head, .cat, .card__name, .card__row, table tr, details, .foot__cta, .foot__cols > div, .vs > div:last-child > *, .faq > div:first-child, .filters, .order__head, .order__form", "data-rv");
     tag(".card__img, .gift > a, .vs__img, .rev__img, .cat__disc", "data-pic");
     const idx = (el) => +el.style.getPropertyValue("--i") || 0;
 
