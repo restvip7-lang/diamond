@@ -32,6 +32,7 @@ export async function POST(req) {
 
   const lang = isLocale(body.lang) ? body.lang : "ru";
   const product = getProducts().find((p) => p.slug === body.product);
+  const size = product?.sizes?.includes(body.size) ? body.size : null;
   const item = product
     ? `${pick(product.name, "ru")}${product.price ? `, ${formatPrice(product.price, "ru")}` : ""}`
     : "Не выбрано, помочь с выбором";
@@ -47,6 +48,7 @@ export async function POST(req) {
     "<b>Новая заявка с сайта Ra.Mi</b>",
     "",
     `<b>Украшение:</b> ${esc(item)}`,
+    ...(product?.sizes ? [`<b>Размер:</b> ${size ? esc(size) : "не выбран, уточнить"}`] : []),
     `<b>Имя:</b> ${esc(name)}`,
     `<b>Телефон:</b> ${esc(formatPhone(phone))}`,
     `<b>Язык сайта:</b> ${lang.toUpperCase()}`,

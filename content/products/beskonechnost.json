@@ -1,0 +1,20 @@
+{
+  "order": 20,
+  "category": "bracelets",
+  "isNew": false,
+  "inStock": true,
+  "price": 56900,
+  "name": { "ru": "Браслет «Бесконечность»", "kk": "«Шексіздік» білезігі", "en": "Infinity bracelet" },
+  "tag": null,
+  "about": { "ru": "Плавные петли из камней переходят одна в другую.", "kk": "Тастардан жасалған иілген ілмектер бірінен біріне өтеді.", "en": "Flowing loops of stones that run into one another." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 3.2,
+    "mm": "4"
+  },
+  "weight": 8.9,
+  "clasp": { "ru": "Замок-коробочка с защёлкой", "kk": "Қауіпсіз қорап құлып", "en": "Box clasp with safety catch" },
+  "sizes": ["16", "17", "18", "19"],
+  "alt": { "ru": "Браслет из переплетённых петель с камнями", "kk": "Тасты ілмектерден өрілген білезік", "en": "Bracelet of interlinked stone loops" },
+  "photos": ["/products/beskonechnost/1.jpg", "/products/beskonechnost/2.jpg"]
+}

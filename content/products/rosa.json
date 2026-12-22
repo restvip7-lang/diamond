@@ -1,0 +1,20 @@
+{
+  "order": 14,
+  "category": "necklaces",
+  "isNew": true,
+  "inStock": true,
+  "price": 45900,
+  "name": { "ru": "Колье «Роса»", "kk": "«Шық» алқасы", "en": "Dew necklace" },
+  "tag": { "ru": "2 карата", "kk": "2 карат", "en": "2 carats" },
+  "about": { "ru": "Капля в ореоле на прочной цепи. Ложится точно в вырез.", "kk": "Берік шынжырдағы ореолды тамшы. Мойын ойығына дәл түседі.", "en": "A pear in a halo on a sturdy chain. It falls right at the neckline." },
+  "stone": {
+    "cut": { "ru": "Груша", "kk": "Алмұрт", "en": "Pear" },
+    "carat": 2,
+    "mm": "7 × 9"
+  },
+  "weight": 4.2,
+  "clasp": { "ru": "Карабин", "kk": "Карабин", "en": "Lobster clasp" },
+  "sizes": ["40", "45", "50"],
+  "alt": { "ru": "Колье с подвеской-каплей", "kk": "Тамшы салпыншақты алқа", "en": "Necklace with a pear pendant" },
+  "photos": ["/products/rosa/1.jpg", "/products/rosa/2.jpg", "/products/rosa/3.jpg"]
+}

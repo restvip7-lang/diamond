@@ -1,0 +1,20 @@
+{
+  "order": 3,
+  "category": "studs",
+  "isNew": false,
+  "inStock": true,
+  "price": 19900,
+  "name": { "ru": "Пусеты «Звезда»", "kk": "«Жұлдыз» сырғалары", "en": "Star studs" },
+  "tag": null,
+  "about": { "ru": "Один камень в шести лапках и ничего лишнего. Первые пусеты, с которых легко начать.", "kk": "Алты тырнақтағы бір тас, артық ештеңе жоқ. Алғашқы сырғаға жақсы таңдау.", "en": "One stone in six prongs and nothing else. An easy first pair." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 1,
+    "mm": "5"
+  },
+  "weight": 1.6,
+  "clasp": { "ru": "Гвоздик с заглушкой", "kk": "Бекіткіші бар шеге", "en": "Butterfly back" },
+  "sizes": null,
+  "alt": { "ru": "Пусеты с одним круглым камнем", "kk": "Бір дөңгелек тасты сырғалар", "en": "Single round stone studs" },
+  "photos": ["/products/zvezda/1.jpg"]
+}

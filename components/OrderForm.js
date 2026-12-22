@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { normalizePhone, cleanName } from "@/lib/order";
 
 // One order form: product, name, phone. The server sends it to Telegram (app/api/order).
-// Any link with data-order="<slug>" (product cards) picks the product and scrolls here.
-export default function OrderForm({ lang, t, products, waHref }) {
+// On a product page the piece is already known: pass fixed="<slug>" (and size) and the list is hidden.
+export default function OrderForm({ lang, t, products = [], waHref, fixed = "", size = "" }) {
   const o = t.order;
-  const [product, setProduct] = useState("");
+  const [product, setProduct] = useState(fixed);
   const [errors, setErrors] = useState({});
   const [state, setState] = useState("idle"); // idle | sending | done | failed
   const started = useRef(0);
@@ -18,19 +18,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
     started.current = Date.now();
     const fromUrl = new URLSearchParams(window.location.search).get("item");
     if (fromUrl && products.some((p) => p.slug === fromUrl)) setProduct(fromUrl);
-
-    const onClick = (e) => {
-      const a = e.target.closest?.("a[data-order]");
-      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-      e.preventDefault();
-      setProduct(a.dataset.order);
-      setState((s) => (s === "done" ? "idle" : s));
-      document.getElementById("order")?.scrollIntoView({ behavior: "smooth", block: "start" });
-      setTimeout(() => nameRef.current?.focus({ preventScroll: true }), 700);
-    };
-    document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
-  }, [products]);
+  }, []);
 
   async function submit(e) {
     e.preventDefault();
@@ -50,6 +38,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           product,
+          size,
           name: f.get("name"),
           phone: f.get("phone"),
           company: f.get("company"),
@@ -61,7 +50,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
       if (data.ok) {
         setState("done");
         formRef.current?.reset();
-        setProduct("");
+        setProduct(fixed);
       } else if (data.errors) {
         setErrors(data.errors);
         setState("idle");
@@ -86,7 +75,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
 
   return (
     <form ref={formRef} className="order__form" onSubmit={submit} noValidate>
-      <div className="field">
+      {!fixed && <div className="field">
         <label htmlFor="o-product">{o.product}</label>
         <div className="field__select">
           <select id="o-product" name="product" value={product} onChange={(e) => setProduct(e.target.value)}>
@@ -96,7 +85,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
             ))}
           </select>
         </div>
-      </div>
+      </div>}
       <div className="field">
         <label htmlFor="o-name">{o.name}</label>
         <input
@@ -124,7 +113,7 @@ export default function OrderForm({ lang, t, products, waHref }) {
           {state === "sending" ? o.sending : o.submit}
           <svg aria-hidden="true"><use href="#ar" /></svg>
         </button>
-        <p className="order__note">{o.consent}</p>
+        <p className="order__note">{o.consent} <a href={`/${lang}/privacy`}>{o.privacy}</a></p>
       </div>
       <p className="order__fail" role="alert">
         {state === "failed" && <>{o.errSend} <a href={waHref}>WhatsApp</a></>}

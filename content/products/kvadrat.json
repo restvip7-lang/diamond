@@ -1,0 +1,20 @@
+{
+  "order": 16,
+  "category": "necklaces",
+  "isNew": false,
+  "inStock": true,
+  "price": 49900,
+  "name": { "ru": "Колье «Кушон»", "kk": "«Кушон» алқасы", "en": "Cushion necklace" },
+  "tag": null,
+  "about": { "ru": "Круглый камень в мягком квадрате из мелких. Крупный акцент на каждый день и на выход.", "kk": "Ұсақ тастардан жасалған жұмсақ шаршыдағы дөңгелек тас. Күнделікке де, қонаққа да.", "en": "A round stone in a soft square of smaller ones, for every day and for evenings." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 2.5,
+    "mm": "8.5"
+  },
+  "weight": 4.9,
+  "clasp": { "ru": "Карабин", "kk": "Карабин", "en": "Lobster clasp" },
+  "sizes": ["40", "45", "50"],
+  "alt": { "ru": "Колье с крупной квадратной подвеской", "kk": "Ірі шаршы салпыншақты алқа", "en": "Necklace with a large cushion halo" },
+  "photos": ["/products/kvadrat/1.jpg", "/products/kvadrat/2.jpg"]
+}

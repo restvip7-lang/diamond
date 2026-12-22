@@ -2,9 +2,19 @@
   "order": 1,
   "category": "studs",
   "isNew": true,
+  "inStock": true,
   "price": 37700,
   "name": { "ru": "Пусеты «Капля»", "kk": "«Тамшы» сырғалары", "en": "Drop studs" },
   "tag": { "ru": "2 карата", "kk": "2 карат", "en": "2 carats" },
-  "alt": { "ru": "Серьги-капли с россыпью камней", "kk": "Тастары шашылған тамшы сырғалар", "en": "Drop earrings set with stones" },
+  "about": { "ru": "Два камня огранки «груша» по карату в каждом ухе. Крупно, ярко и легко носить весь день.", "kk": "Әр құлақта бір караттан «алмұрт» қырлы екі тас. Ірі, жарқын әрі күні бойы тағуға жеңіл.", "en": "Two pear-cut stones, one carat in each ear. Bold, bright and light enough for all day." },
+  "stone": {
+    "cut": { "ru": "Груша", "kk": "Алмұрт", "en": "Pear" },
+    "carat": 2,
+    "mm": "6 × 8"
+  },
+  "weight": 2.1,
+  "clasp": { "ru": "Гвоздик с заглушкой", "kk": "Бекіткіші бар шеге", "en": "Butterfly back" },
+  "sizes": null,
+  "alt": { "ru": "Пусеты с камнями-каплями в чёрной коробке", "kk": "Қара қораптағы тамшы тасты сырғалар", "en": "Pear-cut studs in a black box" },
   "photos": ["/products/kaplya/1.jpg"]
 }

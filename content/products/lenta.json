@@ -1,0 +1,20 @@
+{
+  "order": 19,
+  "category": "bracelets",
+  "isNew": false,
+  "inStock": true,
+  "price": 72900,
+  "name": { "ru": "Браслет «Лента»", "kk": "«Таспа» білезігі", "en": "Ribbon bracelet" },
+  "tag": null,
+  "about": { "ru": "Звенья с камнями сходятся внахлёст, как атласная лента.", "kk": "Тасты буындар атлас таспа сияқты бірінің үстіне бірі түседі.", "en": "Set links overlap like a satin ribbon." },
+  "stone": {
+    "cut": { "ru": "Багет", "kk": "Багет", "en": "Baguette" },
+    "carat": 4.2,
+    "mm": "2 × 4"
+  },
+  "weight": 12.4,
+  "clasp": { "ru": "Замок-коробочка с защёлкой", "kk": "Қауіпсіз қорап құлып", "en": "Box clasp with safety catch" },
+  "sizes": ["16", "17", "18", "19"],
+  "alt": { "ru": "Широкий браслет с дорожкой камней", "kk": "Тас тізбегі бар жалпақ білезік", "en": "Wide bracelet with a line of stones" },
+  "photos": ["/products/lenta/1.jpg", "/products/lenta/2.jpg"]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 2,
+  "category": "studs",
+  "isNew": true,
+  "inStock": true,
+  "price": 32900,
+  "name": { "ru": "Пусеты «Орбита»", "kk": "«Орбита» сырғалары", "en": "Orbit studs" },
+  "tag": { "ru": "Ореол", "kk": "Ореол", "en": "Halo" },
+  "about": { "ru": "Круглый камень в кольце из мелких. Ореол делает центр визуально крупнее.", "kk": "Дөңгелек тас ұсақ тастар шеңберінде. Ореол ортаңғы тасты ірірек көрсетеді.", "en": "A round stone ringed with small ones. The halo makes the centre look larger." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 1.2,
+    "mm": "5"
+  },
+  "weight": 2.4,
+  "clasp": { "ru": "Гвоздик с заглушкой", "kk": "Бекіткіші бар шеге", "en": "Butterfly back" },
+  "sizes": null,
+  "alt": { "ru": "Круглые пусеты с ореолом камней", "kk": "Ореолы бар дөңгелек сырғалар", "en": "Round halo studs" },
+  "photos": ["/products/orbita/1.jpg", "/products/orbita/2.jpg", "/products/orbita/3.jpg"]
+}

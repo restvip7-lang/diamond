@@ -1,0 +1,20 @@
+{
+  "order": 9,
+  "category": "rings",
+  "isNew": false,
+  "inStock": true,
+  "price": 39900,
+  "name": { "ru": "Кольцо «Слезинка»", "kk": "«Көз жасы» жүзігі", "en": "Teardrop ring" },
+  "tag": null,
+  "about": { "ru": "Двойной ореол вокруг капли и витая шинка. Пара к пусетам «Капля».", "kk": "Тамшыны айналған қос ореол және бұралған жүзік. «Тамшы» сырғаларына жұп.", "en": "A double halo around a pear and a twisted band. Pairs with the Drop studs." },
+  "stone": {
+    "cut": { "ru": "Груша", "kk": "Алмұрт", "en": "Pear" },
+    "carat": 1.2,
+    "mm": "5 × 7"
+  },
+  "weight": 3.1,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Кольцо с каплей в двойном ореоле", "kk": "Қос ореолды тамшы жүзік", "en": "Pear ring with a double halo" },
+  "photos": ["/products/slezinka/1.jpg", "/products/slezinka/2.jpg"]
+}

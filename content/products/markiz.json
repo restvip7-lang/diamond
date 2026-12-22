@@ -1,10 +1,20 @@
 {
-  "order": 2,
+  "order": 5,
   "category": "studs",
-  "isNew": true,
-  "price": null,
-  "name": { "ru": "Пусеты «Маркиз»", "kk": "«Маркиз» сырғалары", "en": "Marquise studs" },
+  "isNew": false,
+  "inStock": true,
+  "price": 34900,
+  "name": { "ru": "Серьги «Маркиз»", "kk": "«Маркиз» сырғалары", "en": "Marquise earrings" },
   "tag": null,
-  "alt": { "ru": "Серьги-венки из камней маркиз на чёрном атласе", "kk": "Қара атластағы маркиз тасты сырғалар", "en": "Marquise-stone wreath earrings on black satin" },
+  "about": { "ru": "Венок из камней огранки «маркиз» обнимает мочку уха.", "kk": "«Маркиз» қырлы тастардан өрілген гүлтәж құлақты орай жатады.", "en": "A wreath of marquise-cut stones that curves around the lobe." },
+  "stone": {
+    "cut": { "ru": "Маркиз", "kk": "Маркиз", "en": "Marquise" },
+    "carat": 2.4,
+    "mm": "3 × 6"
+  },
+  "weight": 4.3,
+  "clasp": { "ru": "Гвоздик с заглушкой", "kk": "Бекіткіші бар шеге", "en": "Butterfly back" },
+  "sizes": null,
+  "alt": { "ru": "Серьги-венки из камней маркиз", "kk": "Маркиз тасты гүлтәж сырғалар", "en": "Marquise-stone wreath earrings" },
   "photos": ["/products/markiz/1.jpg"]
 }

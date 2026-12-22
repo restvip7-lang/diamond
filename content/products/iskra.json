@@ -1,0 +1,20 @@
+{
+  "order": 17,
+  "category": "necklaces",
+  "isNew": false,
+  "inStock": true,
+  "price": 27900,
+  "name": { "ru": "Колье «Искра»", "kk": "«Ұшқын» алқасы", "en": "Spark necklace" },
+  "tag": null,
+  "about": { "ru": "Мелкие камни собраны в одну искру на тонкой цепи.", "kk": "Жіңішке шынжырдағы бір ұшқынға жиналған ұсақ тастар.", "en": "Small stones gathered into a single spark on a fine chain." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 0.7,
+    "mm": "2"
+  },
+  "weight": 3.0,
+  "clasp": { "ru": "Карабин", "kk": "Карабин", "en": "Lobster clasp" },
+  "sizes": ["40", "45", "50"],
+  "alt": { "ru": "Колье с небольшой подвеской из камней", "kk": "Тасты шағын салпыншағы бар алқа", "en": "Necklace with a small cluster pendant" },
+  "photos": ["/products/iskra/1.jpg", "/products/iskra/2.jpg"]
+}

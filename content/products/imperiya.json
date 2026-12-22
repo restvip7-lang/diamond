@@ -1,0 +1,20 @@
+{
+  "order": 10,
+  "category": "rings",
+  "isNew": false,
+  "inStock": true,
+  "price": 54900,
+  "name": { "ru": "Кольцо «Империя»", "kk": "«Империя» жүзігі", "en": "Empire ring" },
+  "tag": { "ru": "3 карата", "kk": "3 карат", "en": "3 carats" },
+  "about": { "ru": "Крупный кушон и тройная шинка. Кольцо, которое замечают первым.", "kk": "Ірі кушон және үш қатарлы жүзік. Бірінші болып көзге түсетін жүзік.", "en": "A large cushion cut on a triple band. The ring people notice first." },
+  "stone": {
+    "cut": { "ru": "Кушон", "kk": "Кушон", "en": "Cushion" },
+    "carat": 3,
+    "mm": "9"
+  },
+  "weight": 4.8,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Кольцо с крупным квадратным камнем", "kk": "Ірі шаршы тасты жүзік", "en": "Ring with a large cushion-cut stone" },
+  "photos": ["/products/imperiya/1.jpg", "/products/imperiya/2.jpg"]
+}

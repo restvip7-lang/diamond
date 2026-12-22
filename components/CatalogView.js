@@ -14,7 +14,7 @@ export default function CatalogView({ lang, category }) {
       <section className="sec page-top" aria-labelledby="cat-h">
         <div className="wrap">
           <div className="sec__head">
-            <div><span className="cap">{t.catalog.pageTitle}</span><h2 className="disp" id="cat-h">{title}</h2></div>
+            <div><span className="cap">{t.catalog.pageTitle}</span><h1 className="disp page-h" id="cat-h">{title}</h1></div>
           </div>
           <nav className="filters" aria-label={t.catalog.pageTitle}>
             <a href={`/${lang}/catalog`} aria-current={!category ? "page" : undefined}>{t.catalog.all}</a>
