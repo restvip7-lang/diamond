@@ -1,0 +1,20 @@
+{
+  "order": 13,
+  "category": "rings",
+  "isNew": true,
+  "inStock": true,
+  "price": 47900,
+  "name": { "ru": "Кольцо «Багет»", "kk": "«Багет» жүзігі", "en": "Baguette ring" },
+  "tag": null,
+  "about": { "ru": "Прямоугольные камни вплотную друг к другу. Строгий ледяной блеск.", "kk": "Тік төртбұрышты тастар бір-біріне тығыз орналасқан. Мұздай қатаң жарқыл.", "en": "Rectangular stones set edge to edge for a clean, icy shine." },
+  "stone": {
+    "cut": { "ru": "Багет", "kk": "Багет", "en": "Baguette" },
+    "carat": 4,
+    "mm": "3 × 5"
+  },
+  "weight": 4.5,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Кольцо с камнями огранки багет", "kk": "Багет қырлы тасты жүзік", "en": "Ring of baguette-cut stones" },
+  "photos": ["/products/baget/1.jpg", "/products/baget/2.jpg", "/products/baget/3.jpg"]
+}

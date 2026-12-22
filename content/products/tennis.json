@@ -1,10 +1,20 @@
 {
-  "order": 4,
+  "order": 18,
   "category": "bracelets",
   "isNew": true,
-  "price": null,
+  "inStock": true,
+  "price": 64900,
   "name": { "ru": "Браслет «Теннис»", "kk": "«Теннис» білезігі", "en": "Tennis bracelet" },
-  "tag": null,
+  "tag": { "ru": "Хит", "kk": "Хит", "en": "Best seller" },
+  "about": { "ru": "Непрерывная линия камней вокруг запястья. Гибкий, не цепляется за рукав.", "kk": "Білекті айналған үздіксіз тастар тізбегі. Иілгіш, жеңге ілінбейді.", "en": "An unbroken line of stones around the wrist. Flexible and snag-free." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 5,
+    "mm": "3"
+  },
+  "weight": 7.8,
+  "clasp": { "ru": "Замок-коробочка с защёлкой", "kk": "Қауіпсіз қорап құлып", "en": "Box clasp with safety catch" },
+  "sizes": ["16", "17", "18", "19"],
   "alt": { "ru": "Теннисные браслеты на чёрном бархате", "kk": "Қара барқыттағы теннис білезіктері", "en": "Tennis bracelets on black velvet" },
-  "photos": ["/products/tennis/1.jpg"]
+  "photos": ["/products/tennis/1.jpg", "/products/tennis/2.jpg", "/products/tennis/3.jpg"]
 }

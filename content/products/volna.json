@@ -1,0 +1,20 @@
+{
+  "order": 12,
+  "category": "rings",
+  "isNew": false,
+  "inStock": true,
+  "price": 18900,
+  "name": { "ru": "Кольцо «Волна»", "kk": "«Толқын» жүзігі", "en": "Wave ring" },
+  "tag": null,
+  "about": { "ru": "Тонкий изгиб с мелкими камнями. Хорошо смотрится в паре с солитером.", "kk": "Ұсақ тасты жіңішке иілім. Солитермен бірге әдемі көрінеді.", "en": "A fine curve of small stones that sits neatly against a solitaire." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 0.4,
+    "mm": "1.5"
+  },
+  "weight": 1.7,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Тонкое изогнутое кольцо с камнями", "kk": "Тастары бар жіңішке иілген жүзік", "en": "Fine curved ring with stones" },
+  "photos": ["/products/volna/1.jpg", "/products/galochka/2.jpg"]
+}

@@ -24,9 +24,9 @@ export default function Footer({ lang, t }) {
           <div>
             <h3>{f.colBrand}</h3>
             <ul>
+              <li><a href={`/${lang}/about`}>{f.about}</a></li>
+              <li><a href={`/${lang}/gifts`}>{f.gifts}</a></li>
               <li><a href={`/${lang}#moissanite`}>{f.aboutStone}</a></li>
-              <li><a href={`/${lang}#gift`}>{f.packaging}</a></li>
-              <li><a href={`/${lang}#reviews`}>{f.looks}</a></li>
             </ul>
           </div>
           <div>
@@ -34,11 +34,12 @@ export default function Footer({ lang, t }) {
             <ul>
               <li><a href={waLink(t.wa.general)}>WhatsApp {site.phoneLabel}</a></li>
               <li><a href={site.instagram}>Instagram</a></li>
+              <li><a href={`/${lang}/size`}>{f.size}</a></li>
               <li><a href={`/${lang}#faq`}>{f.faq}</a></li>
             </ul>
           </div>
         </div>
-        <div className="legal"><span>© {new Date().getFullYear()} Ra.Mi</span><span>{f.legal}</span></div>
+        <div className="legal"><span>© {new Date().getFullYear()} Ra.Mi</span><a href={`/${lang}/privacy`}>{f.privacy}</a><span>{f.legal}</span></div>
       </div>
     </footer>
   );

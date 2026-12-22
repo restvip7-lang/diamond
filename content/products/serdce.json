@@ -1,0 +1,20 @@
+{
+  "order": 15,
+  "category": "necklaces",
+  "isNew": false,
+  "inStock": true,
+  "price": 24900,
+  "name": { "ru": "Колье «Сердце»", "kk": "«Жүрек» алқасы", "en": "Heart necklace" },
+  "tag": { "ru": "Подарок", "kk": "Сыйлық", "en": "Gift" },
+  "about": { "ru": "Открытое сердце из мелких камней. Подарок, который понятен без открытки.", "kk": "Ұсақ тастардан жасалған ашық жүрек. Ашықхатсыз-ақ түсінікті сыйлық.", "en": "An open heart of small stones. A gift that needs no card." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 0.5,
+    "mm": "1.5"
+  },
+  "weight": 2.8,
+  "clasp": { "ru": "Карабин", "kk": "Карабин", "en": "Lobster clasp" },
+  "sizes": ["40", "45", "50"],
+  "alt": { "ru": "Колье с подвеской в форме сердца", "kk": "Жүрек салпыншақты алқа", "en": "Heart pendant necklace" },
+  "photos": ["/products/serdce/1.jpg", "/products/serdce/2.jpg"]
+}

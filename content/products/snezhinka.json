@@ -1,0 +1,20 @@
+{
+  "order": 4,
+  "category": "studs",
+  "isNew": true,
+  "inStock": true,
+  "price": 28500,
+  "name": { "ru": "Пусеты «Снежинка»", "kk": "«Қар ұшқыны» сырғалары", "en": "Snowflake studs" },
+  "tag": null,
+  "about": { "ru": "Семь камней складываются в снежинку. Заметны даже при слабом свете.", "kk": "Жеті тас қар ұшқынын құрайды. Әлсіз жарықта да көзге түседі.", "en": "Seven stones form a snowflake that catches even low light." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 0.8,
+    "mm": "4"
+  },
+  "weight": 2.2,
+  "clasp": { "ru": "Гвоздик с заглушкой", "kk": "Бекіткіші бар шеге", "en": "Butterfly back" },
+  "sizes": null,
+  "alt": { "ru": "Пусеты в форме снежинки", "kk": "Қар ұшқыны пішінді сырғалар", "en": "Snowflake-shaped studs" },
+  "photos": ["/products/snezhinka/1.jpg", "/products/snezhinka/2.jpg"]
+}

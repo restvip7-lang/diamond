@@ -1,0 +1,20 @@
+{
+  "order": 11,
+  "category": "rings",
+  "isNew": false,
+  "inStock": true,
+  "price": 31900,
+  "name": { "ru": "Кольцо «Дорожка»", "kk": "«Жол» жүзігі", "en": "Eternity ring" },
+  "tag": null,
+  "about": { "ru": "Камни идут по всему кругу. Носят отдельно или рядом с обручальным.", "kk": "Тастар шеңбер бойымен тізілген. Жеке немесе неке жүзігімен бірге тағады.", "en": "Stones run the full circle. Wear it alone or beside a wedding band." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 1.6,
+    "mm": "2"
+  },
+  "weight": 2.9,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Кольцо с дорожкой камней по кругу", "kk": "Айналасы тасты жүзік", "en": "Full eternity ring" },
+  "photos": ["/products/dorozhka/1.jpg", "/products/dorozhka/2.jpg"]
+}

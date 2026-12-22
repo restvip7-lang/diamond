@@ -1,10 +1,20 @@
 {
-  "order": 3,
+  "order": 7,
   "category": "rings",
   "isNew": true,
-  "price": null,
+  "inStock": true,
+  "price": 29900,
   "name": { "ru": "Кольцо «Солитер»", "kk": "«Солитер» жүзігі", "en": "Solitaire ring" },
   "tag": null,
+  "about": { "ru": "Один карат на тонкой дорожке из камней. Классика для предложения.", "kk": "Ұсақ тастар тізілген жіңішке жүзіктегі бір карат. Ұсыныс жасауға арналған классика.", "en": "One carat on a fine pavé band. The classic for a proposal." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 1,
+    "mm": "6.5"
+  },
+  "weight": 2.6,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
   "alt": { "ru": "Кольцо-солитер на чёрной ткани", "kk": "Қара матадағы солитер жүзік", "en": "Solitaire ring on black fabric" },
-  "photos": ["/products/soliter/1.jpg"]
+  "photos": ["/products/soliter/1.jpg", "/products/soliter/2.jpg"]
 }

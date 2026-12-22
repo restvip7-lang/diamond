@@ -1,6 +1,6 @@
 import { getDict } from "@/lib/i18n";
-import { getProducts, categories, categoryPhotos } from "@/lib/products";
-import { waLink } from "@/lib/site";
+import { getProducts, getProduct, categories, categoryPhotos, giftBands } from "@/lib/products";
+import { site, waLink } from "@/lib/site";
 import ProductCard from "@/components/ProductCard";
 import Facts from "@/components/Facts";
 import Effects from "@/components/Effects";
@@ -140,6 +140,10 @@ export default async function Home({ params }) {
               <a key={src} href={waLink(t.wa.gift)} aria-label={t.gift.aria}><img src={src} alt={t.gift.alts[i]} loading="lazy" /></a>
             ))}
           </div>
+          <nav className="budget" aria-label={t.gift.budget}>
+            <h3>{t.gift.budget}</h3>
+            {giftBands.map((b, i) => <a key={b.id} href={`/${lang}/gifts#${b.id}`}>{t.gifts.bands[i]}</a>)}
+          </nav>
           <div className="care" aria-label={t.care.label}>
             {t.care.items.map(([h, p], i) => (
               <div key={h} className="care__item">
@@ -165,6 +169,22 @@ export default async function Home({ params }) {
                 <figcaption className="who">{cap}</figcaption>
               </figure>
             ))}
+          </div>
+          <div className="rvws">
+            <h3 className="disp">{t.reviews.title}</h3>
+            {site.demo && <p className="lead">{t.reviews.note}</p>}
+            <ul>
+              {t.reviews.items.map(([text, who, slug]) => {
+                const p = getProduct(slug);
+                return (
+                  <li key={slug} className="rvw">
+                    {site.demo && <span className="rvw__tag">{t.reviews.label}</span>}
+                    <blockquote>{text}</blockquote>
+                    <p>{who}{p && <a href={`/${lang}/product/${slug}`}>{pick(p.name, lang)}</a>}</p>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </div>
       </section>

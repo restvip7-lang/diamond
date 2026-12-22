@@ -52,7 +52,7 @@ export default function Effects() {
       const sib = [...el.parentElement.children].filter((c) => c.matches(sel));
       el.style.setProperty("--i", Math.max(0, sib.indexOf(el)));
     });
-    tag(".care__item, .fact, .sec__head, .cat, .card__name, .card__row, table tr, details, .foot__cta, .foot__cols > div, .vs > div:last-child > *, .faq > div:first-child, .filters, .order__head, .order__form", "data-rv");
+    tag(".care__item, .fact, .sec__head, .cat, .card__name, .card__row, table tr, details, .foot__cta, .foot__cols > div, .vs > div:last-child > *, .faq > div:first-child, .filters, .rvw, .order__head, .order__form", "data-rv");
     tag(".card__img, .gift > a, .vs__img, .rev__img, .cat__disc", "data-pic");
     const idx = (el) => +el.style.getPropertyValue("--i") || 0;
 
@@ -158,18 +158,40 @@ export default function Effects() {
     const mm = gsap.matchMedia();
     let cancelled = false;
 
-    ctx.add(() => {
-      if (pin && hero) {
-        gsap.set(hero, { "--p": 0 });
-        gsap.to(hero, { "--p": 1, ease: "none", scrollTrigger: { trigger: pin, start: "top top", end: "bottom bottom", scrub: 0.8 } });
-      }
+    mm.add("(min-width: 601px)", () => {
+      if (!pin || !hero) return;
+      gsap.set(hero, { "--p": 0 });
+      gsap.to(hero, { "--p": 1, ease: "none", scrollTrigger: { trigger: pin, start: "top top", end: "bottom bottom", scrub: 0.8 } });
+      return () => hero.style.removeProperty("--p");
+    });
+
+    // Opened with an address like /ru#order: ScrollTrigger measures the page and adds room for
+    // the pinned row, which used to leave the visitor at the top. Go to the section once it is done,
+    // unless they already started scrolling or came back with the browser's Back button.
+    let moved = performance.getEntriesByType("navigation")[0]?.type === "back_forward";
+    ["wheel", "touchmove", "keydown", "pointerdown"].forEach((ev) => on(window, ev, () => { moved = true; }, { passive: true }));
+    const toHash = () => {
+      if (moved || cancelled || !location.hash) return;
+      document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
+    };
+    if (document.readyState !== "complete") on(window, "load", () => setTimeout(toHash, 60));
+    // links to a section of the page you are on glide
+    on(document, "click", (e) => {
+      const a = e.target.closest?.("a[href*='#']");
+      if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const u = new URL(a.href);
+      const to = u.pathname === location.pathname && u.hash && document.getElementById(u.hash.slice(1));
+      if (!to) return;
+      e.preventDefault();
+      history.pushState(null, "", u.hash);
+      to.scrollIntoView({ behavior: "smooth" });
     });
 
     document.fonts.ready.then(() => {
       if (cancelled) return;
       ctx.add(() => {
         // section titles: letters rise out of each line
-        document.querySelectorAll("h2.disp").forEach((h2) => SplitText.create(h2, {
+        document.querySelectorAll("h1.page-h, h2.disp").forEach((h2) => SplitText.create(h2, {
           type: "lines,words,chars", mask: "lines", linesClass: "ln", charsClass: "ch", autoSplit: true,
           onSplit(self) {
             h2.classList.add("split");
@@ -213,6 +235,7 @@ export default function Effects() {
         return () => root.classList.remove("gs-lane");
       });
       ScrollTrigger.refresh();
+      toHash();
     });
 
     return () => {

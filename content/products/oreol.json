@@ -1,0 +1,20 @@
+{
+  "order": 8,
+  "category": "rings",
+  "isNew": true,
+  "inStock": true,
+  "price": 42900,
+  "name": { "ru": "Кольцо «Ореол»", "kk": "«Ореол» жүзігі", "en": "Halo ring" },
+  "tag": { "ru": "Хит", "kk": "Хит", "en": "Best seller" },
+  "about": { "ru": "Круглый камень в ореоле, шинка раздваивается к центру. Сверкает с любой стороны.", "kk": "Ореолдағы дөңгелек тас, жүзік ортасына қарай екіге бөлінеді. Кез келген жағынан жарқырайды.", "en": "A round stone in a halo on a split band. It sparkles from every side." },
+  "stone": {
+    "cut": { "ru": "Круг", "kk": "Дөңгелек", "en": "Round" },
+    "carat": 1.5,
+    "mm": "7"
+  },
+  "weight": 3.4,
+  "clasp": null,
+  "sizes": ["15.5", "16", "16.5", "17", "17.5", "18", "18.5"],
+  "alt": { "ru": "Кольцо с круглым камнем в ореоле", "kk": "Ореолдағы дөңгелек тасты жүзік", "en": "Round halo ring" },
+  "photos": ["/products/oreol/1.jpg", "/products/oreol/2.jpg", "/products/oreol/3.jpg"]
+}

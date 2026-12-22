@@ -1,0 +1,20 @@
+{
+  "order": 6,
+  "category": "studs",
+  "isNew": false,
+  "inStock": true,
+  "price": 58900,
+  "name": { "ru": "Серьги «Каскад»", "kk": "«Каскад» сырғалары", "en": "Cascade earrings" },
+  "tag": { "ru": "Вечерние", "kk": "Кешкі", "en": "Evening" },
+  "about": { "ru": "Длинные серьги с россыпью камней. Для свадьбы, сцены и вечера, который запомнят.", "kk": "Тастар шашылған ұзын сырғалар. Тойға, сахнаға және есте қалар кешке.", "en": "Long earrings scattered with stones, for weddings, stages and evenings to remember." },
+  "stone": {
+    "cut": { "ru": "Маркиз", "kk": "Маркиз", "en": "Marquise" },
+    "carat": 5,
+    "mm": "3 × 6"
+  },
+  "weight": 8.6,
+  "clasp": { "ru": "Английский замок", "kk": "Ағылшын құлпы", "en": "Lever back" },
+  "sizes": null,
+  "alt": { "ru": "Длинные серьги с россыпью камней", "kk": "Тастар шашылған ұзын сырғалар", "en": "Long earrings set with stones" },
+  "photos": ["/products/kaskad/1.jpg", "/products/kaskad/2.jpg"]
+}
